@@ -1,4 +1,4 @@
-# VectorDB — Build a Vector Database from scratch
+ VectorDB — Build a Vector Database from scratch
 
 A fully working **Vector Database** built from scratch  with a web UI.  
 Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-side, plus a **RAG pipeline** powered by a local LLM via Ollama.
